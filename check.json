@@ -1,0 +1,11 @@
+{
+  "command": [
+    "node",
+    "app.mjs"
+  ],
+  "expected": {
+    "layers": 2,
+    "turns": 6,
+    "lengthMm": 1884.96
+  }
+}
